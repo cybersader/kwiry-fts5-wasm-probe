@@ -1,0 +1,35 @@
+# Frozen release hashes
+
+Each GitHub release includes its own `SHA256SUMS` asset covering the five install/distribution files other than the checksum file itself.
+
+## 0.0.1
+
+```text
+3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986  LICENSE
+a6f109bb78b4e481310e32b34404615509b11449624711fb4732ab98889a3525  THIRD_PARTY_NOTICES.md
+f1d618773e81d5ed9664cd5bb2c68686394dba08759731f9e9ddda956264375d  main.js
+7d9e957279097806c16f32989785f3c15e762467ce1ea3986cbd02f3df190466  manifest.json
+d541d9f4c45ce1bb07b4697f465418fa218d614f4a767f7fd4008a6b23d0bf05  styles.css
+```
+
+`SHA256SUMS` SHA-256:
+
+```text
+3055ecfea5b4dcd4626b7e75843ff4a44ef2c6187146e7e72abe569d846a661e
+```
+
+## 0.0.2
+
+```text
+3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986  LICENSE
+a6f109bb78b4e481310e32b34404615509b11449624711fb4732ab98889a3525  THIRD_PARTY_NOTICES.md
+f1d618773e81d5ed9664cd5bb2c68686394dba08759731f9e9ddda956264375d  main.js
+61aeb18b292086b470a5659a5301fb2bacb9b802728a9d90c768ceb1551a0055  manifest.json
+d541d9f4c45ce1bb07b4697f465418fa218d614f4a767f7fd4008a6b23d0bf05  styles.css
+```
+
+`SHA256SUMS` SHA-256:
+
+```text
+2c337fdb12f62bc3f6a31479a74a2ecb81b791b4b062cf12c6fd8ee3e20d88d4
+```
